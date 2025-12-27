@@ -1,0 +1,6 @@
+com\examly\springapp\SpringappApplication.class
+com\examly\springapp\model\Category.class
+com\examly\springapp\controller\CategoryController.class
+com\examly\springapp\model\Feedback.class
+com\examly\springapp\controller\FeedbackController.class
+com\examly\springapp\service\CategoryService.class
